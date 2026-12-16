@@ -1,6 +1,6 @@
 # Research sources and attribution
 
-检索时间：2026-10-10。本文记录**设计思路来源**，非第三方文件拷贝或保证。实际引用/再分发第三方 Skill 前，请检查仓库和单项内容许可证（有些仓库整体软件与 Skill 内容许可不同）。
+检索时间：2026-12-16。本文记录**设计思路来源**，非第三方文件拷贝或保证。实际引用/再分发第三方 Skill 前，请检查仓库和单项内容许可证（有些仓库整体软件与 Skill 内容许可不同）。
 
 | 参考来源 | 查看原始 `SKILL.md` | 借鉴（重新归纳） | 适用组件 |
 | --- | --- | --- | --- |
@@ -20,6 +20,14 @@
 | Paper2Code | https://github.com/SCUTxyx/paper2code/blob/main/SKILL.md | 公式到代码映射、性质/梯度测试、诚实差距清单 | paper-reproduction |
 | Codex academic suite | https://github.com/Imbad0202/academic-research-skills-codex/blob/main/skills/academic-research-suite/SKILL.md | 单入口路由、大量子工作流按需加载 | 架构参考 |
 
+## Repository-native Skill: research-experiment-output
+
+- **Origin:** User-provided Medical-WSSS `research-experiment-output` V1.2, revised into V1.3.0 for this repository.
+- **Changes:** Initialization strategy now follows experiment preregistration and project policy rather than one universal rule; controlled ablations, additive modules, independent methods, major architecture changes and same-run resume are distinguished. Medical-WSSS-specific requirements and output details are separated into progressive references.
+- **Third-party content:** No third-party Skill text, code, assets or examples are copied into this Skill.
+- **License:** This repository has not selected a root license for its original Skill content. The upstream project is a user-provided local Skill, not a third-party public source.
+
 **拒绝照搬的行为：** 不采用无授权自动持续训练、不预加载几十 KB 的总纲、不强加特定实验平台、不开新 GPU 实验填补证据空缺、不过度承诺复现或 SOTA。
 
-这些文件为对公开工作流的**原创综合**，不是对原作的翻译或派生拷贝。若以后你从上游直接复制部分 `SKILL.md`/脚本，请分别遵守对应授权（例如 `rseng-agent-skills` 的 Skill 内容可能采用 CC BY 4.0）；在本仓库另建明确来源和许可记录。
+这些文件为对公开工作流的**原创综合**，不是对原作的翻译或派生拷贝。若以后从上游直接复制部分 `SKILL.md`/脚本，请分别遵守对应授权。
+
