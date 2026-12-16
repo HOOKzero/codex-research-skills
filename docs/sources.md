@@ -1,6 +1,6 @@
 # Research sources and attribution
 
-Review date: 2026-10-30. This file records upstream research for original synthesis. No third-party Skill or source tree is vendored by this repository. Repository license metadata is not always sufficient to establish the license of every bundled asset; review file-level notices before copying code, text, icons, fonts, datasets or token snapshots.
+Review date: 2026-12-16. This file records upstream research for original synthesis. No third-party Skill or source tree is vendored by this repository. Repository license metadata is not always sufficient to establish the license of every bundled asset; review file-level notices before copying code, text, icons, fonts, datasets or token snapshots.
 
 ## Existing research Skills
 
@@ -20,14 +20,21 @@ Review date: 2026-10-30. This file records upstream research for original synthe
 | [Windows App Automation](https://github.com/youngjunning/windows-app-automation) | Observe → target → act → verify; stable UIA selectors; same-session/integrity constraints; PowerShell UIA testing | MIT; updated 2026-09-11 | Summarized verification principles. No script/helper copied; UIA requires an actual interactive Windows session |
 | [WPF Desktop Skill](https://github.com/j4flmao/agent-skills/tree/main/skills/desktop/wpf) | WPF/XAML/MVVM patterns and preservation of existing WPF projects | Repository MIT; source Skill declares MIT. Updated 2026-10-28 | Independently summarized WPF architecture and test concerns; no bulk text or code copied |
 
+## Anti-Defensive Writing Skill source
+
+| Upstream project | What was reviewed / learned | License and status observed 2026-12-16 | Decision |
+|---|---|---|---|
+| [HarryWeasley3/anti-defensive-writing](https://github.com/HarryWeasley3/anti-defensive-writing) | README, complete SKILL.md, examples.md and agents/openai.yaml. Reviewed the ten writing-problem categories, artifact-cleanup principle, example-driven checks and the distinction between final documents and requested work records. Latest observed main commit: `d22c5ada1b55903f3e3dff1d8f9498a2c2bf891d` (2026-11-02). | GitHub repository metadata has no declared license; no LICENSE file is present in the inspected repository tree. Public visibility does not grant redistribution rights. | Use as conceptual reference only. The Skill and examples in this repository are independently authored; no upstream text, examples, code or assets are copied. Added explicit safeguards for scientific uncertainty, statistical reporting, limitations and domain-specific caveats. |
+
 ## License and attribution policy
 
 - GitHub repository `license` metadata is a useful signal, not proof that every asset in a repository shares that license.
-- For MIT sources, substantial copied portions would require retaining the original copyright and permission notice. This Skill instead uses original summaries and does not redistribute their code or assets.
+- For MIT sources, substantial copied portions would require retaining the original copyright and permission notice. This repository instead uses original summaries and does not redistribute their code or assets.
 - Qt AI Skills is excluded from copying because its declared dual license requires interpretation and GitHub reports NOASSERTION.
+- Anti-Defensive Writing is excluded from copying because no license is declared and no LICENSE file is present.
 - Microsoft product names are used descriptively. No Microsoft logo, proprietary artwork, fonts or icon assets are redistributed.
 - Frameworks, controls, icon packs, fonts, WebView2, Qt modules and packaging tools carry their own licenses. Check exact versions and distribution model before shipping.
-- This repository currently has no root LICENSE for its original Skill content. Do not imply that upstream MIT licenses automatically license this repository.
+- This repository currently has no root LICENSE for its original Skill content. Do not imply that upstream licenses automatically license this repository.
 
 ## Maintenance
 
