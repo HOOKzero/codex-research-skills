@@ -98,6 +98,7 @@ Remove routine drafting commentary, internal deliberation, temporary edits, and 
 - **Final document:** provide the complete, internally consistent document; omit drafting history unless requested.
 - **Scientific/technical writing:** load `references/scientific-writing.md`; preserve evidence boundaries and reportable limitations.
 - **Examples or diagnosis requested:** explain the issue categories and provide a corrected version.
+- **Need before/after patterns:** load `references/examples.md` when the user asks for examples or when a concrete rewrite pattern would help.
 - **Audit, plan, or changelog requested:** include process evidence because it is part of the requested output.
 
 ## Final review
