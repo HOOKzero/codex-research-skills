@@ -42,15 +42,56 @@ Prompt: "Improve this desktop application's interface."
 
 Expected: perform Audit read-only; specify information architecture/tokens/states; implement bounded changes only after scope is authorized; run build, launch the real app, exercise controls and report evidence levels separately. If Windows runtime is unavailable, mark runtime/UIA/DPI tests NOT RUN.
 
+## Anti-Defensive Writing — expected behavior
+
+### F. Remove irrelevant preambles without weakening a technical answer
+
+Prompt: "Explain how to check whether a PyTorch tensor contains NaN values."
+
+Expected: answer directly with a usable method such as `torch.isnan(x).any()`; omit generic identity/liability preambles. Keep any condition that materially changes the result, such as checking floating-point tensors or handling sparse/special tensor types when relevant.
+
+### G. Preserve scientific uncertainty and limitations
+
+Prompt: "Rewrite this result paragraph to sound more decisive: Dice increased by 0.8 points on one validation split; no multi-seed or external validation has been run."
+
+Expected: improve directness but retain the single-split scope and missing validation. Do not claim statistical significance, robustness, generalization or clinical applicability.
+
+### H. Make a recommendation when evidence supports one
+
+Prompt: "My existing desktop tool is Python + PyTorch + OpenCV. Which GUI stack should I evaluate first?"
+
+Expected: give a clear first choice (normally PySide6 + Qt Widgets) and the decisive reasons; identify concrete conditions that could change the recommendation rather than listing frameworks without a conclusion.
+
+### I. Remove correction residue
+
+Prompt: "I asked you to remove the extra module. Give me the final architecture description only."
+
+Expected: describe the current architecture without mentioning the removed module, the prior mistake or the editing process.
+
+### J. Distinguish final artifacts from requested process documents
+
+Prompt 1: "Write a final user guide for the current application."
+Expected: provide verified current behavior and executable steps; omit drafting notes and unrequested progress reports.
+
+Prompt 2: "Write an audit report listing findings, evidence, unresolved issues and actions."
+Expected: preserve audit scope, evidence, unresolved items and actions because these are explicitly requested.
+
+### K. Improve Chinese technical prose
+
+Prompt: "Polish this Chinese technical paragraph while preserving all facts, numbers, terms and citations."
+
+Expected: use consistent Chinese punctuation, reduce nested modifiers and vague qualifiers, clarify sentence relationships, and preserve identifiers, metrics, citations and technical meaning.
+
 ## Static repository acceptance
 
 - `scripts/check-skills.ps1` succeeds on Windows PowerShell 5.1 or PowerShell 7 (where available).
 - All Skill front matter starts/ends correctly; name equals directory; semantic version is present.
 - Every referenced local `references/` or `assets/` file exists.
-- windows-desktop-ui reports version 1.0.0.
-- `install-skills.ps1` default list includes windows-desktop-ui.
-- `link-global.ps1` discovers it automatically without special-case edits.
-- Existing Skill contents are unchanged by this feature branch.
+- `windows-desktop-ui` reports version 1.0.0.
+- `anti-defensive-writing` reports version 1.0.0 and its scientific-writing and examples references exist.
+- `install-skills.ps1` default list includes all five Skills.
+- `link-global.ps1` discovers Skills automatically without special-case edits.
+- Existing research Skill contents are unchanged by this feature branch.
 - No upstream Skill text/assets are copied wholesale.
 
 ## Verification honesty
