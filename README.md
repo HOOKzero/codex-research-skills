@@ -1,6 +1,6 @@
 # Codex Research Skills
 
-A reusable, progressively loaded Agent Skill library for research engineering and Windows desktop application development. GitHub is the canonical source; install/link Skills separately in each machine or execution environment.
+A reusable, progressively loaded Agent Skill library for research engineering, Windows desktop application development, and clear technical writing. GitHub is the canonical source; install/link Skills separately in each machine or execution environment.
 
 ## Skills
 
@@ -10,8 +10,21 @@ A reusable, progressively loaded Agent Skill library for research engineering an
 | `research-coding` | 1.0.0 | Deep-learning experiments, baseline protection, fair comparisons and provenance |
 | `paper-reproduction` | 1.0.0 | Method extraction, faithful implementation and independent evidence audit |
 | `windows-desktop-ui` | 1.0.0 | Framework selection, desktop UX, implementation and real UI verification |
+| `anti-defensive-writing` | 1.0.0 | Clear Chinese answers and documents; remove irrelevant defenses without weakening evidence |
 
-Load selectively: ordinary code work → `$token-efficient-coding`; ML experiments → add `$research-coding`; paper implementation → add `$paper-reproduction`; Windows GUI work → `$windows-desktop-ui`.
+Load selectively:
+- Ordinary repository work → `$token-efficient-coding`.
+- ML experiments → add `$research-coding`.
+- Paper implementation → add `$paper-reproduction`.
+- Windows GUI work → `$windows-desktop-ui`.
+- Chinese writing, academic editing, technical reports or final deliverables → `$anti-defensive-writing`.
+- For research writing, combine `$anti-defensive-writing` with `$research-coding` or `$paper-reproduction`; the domain Skill governs evidence and scientific validity.
+
+## Anti-Defensive Writing Skill
+
+The Skill improves directness and readability across Chinese Q&A, papers, proposals, reports, README files, operating instructions, code comments and PR descriptions. It checks unnecessary disclaimers, vague qualifications, pre-emptive defenses, evasive balance, stale correction references, weak transitions, nested modifiers, abstract prose, Chinese punctuation and unrequested work-log content.
+
+It includes a dedicated scientific-writing reference. Concision must not erase sample sizes, statistical uncertainty, limitations, negative results, citations, reproducibility details or safety requirements. Explicitly requested audit reports, plans and changelogs retain their evidence and process information.
 
 ## Windows desktop UI Skill
 
@@ -65,7 +78,7 @@ Each machine and remote execution environment needs its own clone/link or suppor
 
 ## Repository workflow
 
-Edit under `skills/<name>/`; run `scripts/check-skills.ps1`; perform relevant behavior tests in `tests/behavior-tests.md`; then commit and push. Keep main Skill files concise and place stack-specific details in `references/`.
+Edit under `skills/<name>/`; run `scripts/check-skills.ps1`; perform relevant behavior tests in `tests/behavior-tests.md`; then commit and push. Keep main Skill files concise and place stack-specific or domain-specific details in `references/`.
 
 ## Client boundaries
 
